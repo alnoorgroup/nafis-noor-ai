@@ -12,3 +12,13 @@ DRAFT_firestore.rules
 .env*
 !.env.example
 
+# Android
+.gradle/
+app/build/
+*.apk
+*.aab
+.idea/
+.cxx/
+local.properties
+
+

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 52" width="220" height="52" fill="none">
+  <!-- Emblem: Islamic Geometric 8-pointed star & Noor light core -->
+  <g transform="translate(192, 26)">
+    <!-- Rotating geometric squares forming 8-point star -->
+    <rect x="-14" y="-14" width="28" height="28" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.6" opacity="0.9"/>
+    <rect x="-14" y="-14" width="28" height="28" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.6" transform="rotate(45)" opacity="0.9"/>
+    <!-- Inner diamond -->
+    <rect x="-7.5" y="-7.5" width="15" height="15" rx="1.5" fill="#FFFFFF" opacity="0.85" transform="rotate(22.5)"/>
+    <!-- Central luminous dot -->
+    <circle cx="0" cy="0" r="2.8" fill="#14161A"/>
+  </g>
+
+  <!-- Arabic Typography -->
+  <g text-anchor="end">
+    <!-- Main Title -->
+    <text x="168" y="27" font-family="'Amiri', 'Traditional Arabic', 'Scheherazade New', serif" font-size="22" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">
+      نَفِيسُ نُور
+    </text>
+    <!-- Subtitle -->
+    <text x="168" y="42" font-family="'Amiri', 'Traditional Arabic', sans-serif" font-size="9.5" font-weight="600" fill="#A8A29E" opacity="0.9" letter-spacing="0.3">
+      المصحف والرفيق الذكي
+    </text>
+  </g>
+</svg>
