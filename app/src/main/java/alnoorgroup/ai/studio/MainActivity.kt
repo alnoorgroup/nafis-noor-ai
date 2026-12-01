@@ -47,7 +47,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        val domain = "nafisnoor.ai.studio"
+        val domain = "nafisnoor.site"
 
         val assetLoader = WebViewAssetLoader.Builder()
             .setDomain(domain)

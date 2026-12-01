@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "ai.nafisnoor.app"
+    namespace = "com.alnoorgroup.nafisnoor"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "ai.nafisnoor.app"
+        applicationId = "com.alnoorgroup.nafisnoor"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
